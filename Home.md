@@ -4,6 +4,10 @@ Security that’s hard to hack even if you are hacked.
 
 ***
 
+**Quick Install:**
+
+ `curl -L https://raw.githubusercontent.com/g-booking/g-vault/main/gvault_install-0.90.sh | bash`
+
 **Summary:**
 
 g-Vault allows seamless secure access to any recognised system such as Postgres, mySQL, REDIS or any UNIX subsystem you may already be leveraging within your infrastructure. In-addition, it seamlessly secures any sensitive data such as backups, files or documents.
