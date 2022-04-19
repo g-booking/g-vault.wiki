@@ -6,7 +6,7 @@ Security that’s hard to hack even if you are hacked.
 
 **Quick Install:**
 
- `curl -L https://raw.githubusercontent.com/g-booking/g-vault/main/gvault_install-0.90.sh | bash`
+`curl -L https://raw.githubusercontent.com/g-booking/g-vault/main/gvault_install-0.90.sh | bash`
 
 **Summary:**
 
